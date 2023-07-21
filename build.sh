@@ -1,4 +1,2 @@
-docker build \
-  -t user/my-site:test \
-  --build-arg HUGO_BASEURL=http://localhost:8080 \
-  .
+docker build . -t gitea.linuxburken.se/zooper/photo-blog
+docker push gitea.linuxburken.se/zooper/photo-blog
